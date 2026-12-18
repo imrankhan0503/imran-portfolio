@@ -33,7 +33,7 @@ export default function About() {
           <h2 className="font-display text-4xl tracking-tight">About me</h2>
           <p className="text-lg leading-relaxed text-body">
             I&apos;m a Frontend Developer student at Futuregames in Stockholm. I
-            first studied Computer Science, then spent nine years leading shifts
+            first studied Computer Science, then spent about eight years leading shifts
             in a busy restaurant, and now I&apos;m back in tech, turning briefs
             into things people can actually use.
           </p>
