@@ -14,13 +14,13 @@ export default function Projects() {
       </div>
 
       <article className="flex flex-wrap overflow-hidden rounded-[20px] border border-line bg-white">
-        <div className="relative min-h-[300px] flex-[1_1_480px] bg-[#e9ebf3] md:min-h-[380px]">
+        <div className="relative min-h-[340px] flex-[1_1_480px] bg-[#7b3aec] md:min-h-[400px]">
           <Image
             src={featured.image}
             alt={featured.imageAlt}
             fill
             sizes="(max-width: 900px) 100vw, 560px"
-            className="object-cover object-left"
+            className="object-contain object-center"
           />
         </div>
         <div className="flex min-w-0 flex-[1_1_420px] flex-col gap-4 p-7 md:p-9">

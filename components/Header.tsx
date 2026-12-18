@@ -9,7 +9,7 @@ const links = [
 
 export default function Header() {
   return (
-    <header className="sticky top-0 z-10 border-b border-line bg-white/95 backdrop-blur">
+    <header className="z-10 md:sticky md:top-0 border-b border-line bg-white/95 backdrop-blur">
       <nav
         aria-label="Main"
         className="mx-auto flex max-w-[1120px] flex-wrap items-center justify-between gap-4 px-6 py-4"
