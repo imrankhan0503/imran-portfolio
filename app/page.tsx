@@ -4,10 +4,13 @@ import Projects from "@/components/Projects";
 import About from "@/components/About";
 import Skills from "@/components/Skills";
 import Contact from "@/components/Contact";
+import { CvProvider } from "@/components/cv/CvContext";
+import { getCvInfo } from "@/lib/cv";
 
 export default function Home() {
+  const { size } = getCvInfo();
   return (
-    <>
+    <CvProvider size={size}>
       <Header />
       <main>
         <Hero />
@@ -16,6 +19,6 @@ export default function Home() {
         <Skills />
       </main>
       <Contact />
-    </>
+    </CvProvider>
   );
 }
