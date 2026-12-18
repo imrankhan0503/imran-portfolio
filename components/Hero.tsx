@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Button from "./Button";
+import CvCard from "./cv/CvCard";
 import { site } from "@/data/site";
 
 export default function Hero() {
@@ -19,10 +20,8 @@ export default function Hero() {
         </p>
         <div className="flex flex-wrap gap-3">
           <Button href="#projects">See my projects</Button>
-          <Button href={site.cv} variant="secondary" external>
-            Download CV (PDF)
-          </Button>
         </div>
+        <CvCard />
         <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm text-muted">
           <li>Stockholm, Sweden</li>
           <li>English – professional</li>
