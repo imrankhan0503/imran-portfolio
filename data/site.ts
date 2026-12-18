@@ -33,7 +33,7 @@ export const featured: Project = {
   ],
   tags: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS", "Supabase"],
   image: "/projects/smarthome.jpg",
-  imageAlt: "SmartHome login page with a house illustration",
+  imageAlt: "SmartHome start screen: Your whole home, in one place",
   live: "https://smarthome-gamma-one.vercel.app",
   code: "https://github.com/imrankhan0503/smarthome",
 };
