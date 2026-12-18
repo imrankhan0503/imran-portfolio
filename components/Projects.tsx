@@ -14,16 +14,18 @@ export default function Projects() {
       </div>
 
       <article className="flex flex-wrap overflow-hidden rounded-[20px] border border-line bg-white">
-        <div className="relative min-h-[340px] flex-[1_1_480px] bg-[#7b3aec] md:min-h-[400px]">
-          <Image
-            src={featured.image}
-            alt={featured.imageAlt}
-            fill
-            sizes="(max-width: 900px) 100vw, 560px"
-            className="object-contain object-center"
-          />
+        <div className="flex-[1_1_480px] p-3 md:p-4">
+          <div className="relative h-full min-h-[320px] overflow-hidden rounded-2xl bg-[#7b3aec] md:min-h-[380px]">
+            <Image
+              src={featured.image}
+              alt={featured.imageAlt}
+              fill
+              sizes="(max-width: 900px) 100vw, 560px"
+              className="object-contain object-center"
+            />
+          </div>
         </div>
-        <div className="flex min-w-0 flex-[1_1_420px] flex-col gap-4 p-7 md:p-9">
+        <div className="flex min-w-0 flex-[1_1_420px] flex-col gap-4 p-7 md:py-9 md:pr-9 md:pl-6">
           <p className="text-[13px] font-semibold tracking-wider text-accent uppercase">{featured.label}</p>
           <h3 className="font-display text-3xl font-semibold">{featured.title}</h3>
           <p className="leading-relaxed text-body">{featured.description}</p>
@@ -51,8 +53,10 @@ export default function Projects() {
       <div className="grid gap-6 md:grid-cols-2">
         {projects.map((p) => (
           <article key={p.title} className="flex flex-col overflow-hidden rounded-[20px] border border-line bg-white">
-            <div className="relative aspect-video bg-[#e9ebf3]">
-              <Image src={p.image} alt={p.imageAlt} fill sizes="(max-width: 768px) 100vw, 540px" className="object-cover object-top" />
+            <div className="p-3 pb-0 md:p-4 md:pb-0">
+              <div className="relative aspect-video overflow-hidden rounded-2xl border border-line bg-[#e9ebf3]">
+                <Image src={p.image} alt={p.imageAlt} fill sizes="(max-width: 768px) 100vw, 540px" className="object-cover object-top" />
+              </div>
             </div>
             <div className="flex flex-col gap-3 p-7">
               <p className="text-[13px] font-semibold tracking-wider text-subtle uppercase">{p.label}</p>
