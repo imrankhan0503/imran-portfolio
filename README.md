@@ -4,7 +4,7 @@ My personal portfolio, built with **Next.js, TypeScript and Tailwind CSS**.
 
 I'm a Frontend Developer student at Futuregames in Stockholm, looking for a **LIA internship from 4 January to 21 May 2027**.
 
-- **Live site:** _add Vercel link_
+- **Live site:** https://imrankhan-dev.vercel.app
 - **CV:** [Imran_Khan_CV.pdf](public/Imran_Khan_CV.pdf)
 
 ## What's on the site
