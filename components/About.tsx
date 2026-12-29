@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { path } from "@/data/site";
 import { ClockIcon, TeamIcon, UserIcon } from "./Icons";
 
@@ -8,7 +8,7 @@ const strengths = [
   {
     icon: <ClockIcon />,
     title: "Calm under pressure",
-    text: "Nine years of rush hours taught me to prioritise, stay focused and keep things moving.",
+    text: "Eight years of rush hours taught me to prioritise, stay focused and keep things moving.",
   },
   {
     icon: <TeamIcon />,
@@ -24,6 +24,12 @@ const strengths = [
 
 export default function About() {
   const [selected, setSelected] = useState("fg");
+
+  useEffect(() => {
+    
+    if(new Date () >= new Date("2027-01-04")) setSelected("lia")
+  },[])
+
   const step = path.find((s) => s.id === selected) ?? path[3];
 
   return (
