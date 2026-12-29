@@ -99,7 +99,7 @@ export default function Header() {
           </a>
         ))}
         <div className="mx-1 mt-1.5 flex flex-wrap items-center justify-between gap-2 border-t border-line px-2 pt-3 pb-1.5">
-          <span className="rounded-full bg-[#e6f4ea] px-2.5 py-1 text-xs font-semibold text-[#14532d]">Available for LIA</span>
+          <span className="rounded-full bg-[#e6f4ea] px-2.5 py-1 text-xs font-semibold text-[#14532d]">LIA at TXL IT</span>
           <span className="flex gap-4 text-sm font-semibold">
             <a href={site.github} target="_blank" rel="noopener noreferrer">GitHub</a>
             <a href={site.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>

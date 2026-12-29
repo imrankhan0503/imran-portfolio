@@ -9,14 +9,14 @@ export default function Hero() {
       <div className="flex min-w-0 flex-[999_1_560px] flex-col gap-5">
         <p className="inline-flex items-center gap-2 self-start rounded-full bg-[#e6f4ea] px-3 py-1.5 text-sm font-semibold text-[#14532d]">
           <span aria-hidden="true" className="h-2 w-2 rounded-full bg-[#16a34a]" />
-          Available for LIA · {site.lia}
+           LIA at TXL IT · {site.lia}
         </p>
         <h1 className="font-display text-4xl leading-[1.05] font-bold tracking-tight sm:text-5xl lg:text-6xl">
           Frontend developer building real web apps with React, Next.js and Supabase.
         </h1>
         <p className="max-w-[620px] text-lg leading-relaxed text-body">
-          I&apos;m Imran Khan, a Frontend Developer student at Futuregames in Stockholm. I&apos;m looking for a LIA
-          internship where I can ship features with a real team.
+          I&apos;m Imran Khan, a Frontend Developer student at Futuregames in Stockholm, starting my LIA
+          internship at TXL IT in January 2027.
         </p>
         <div className="flex flex-wrap gap-3">
           <Button href="#projects">See my projects</Button>
