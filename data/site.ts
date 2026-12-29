@@ -114,7 +114,7 @@ export const path: Step[] = [
     when: "Jan – May 2027",
     title: "LIA internship",
     place: "TXL IT",
-    did: "I'm looking for a team in Stockholm where I can work on a real product from 4 January to 21 May 2027.",
+    did: "Frontend developer intern at TXL IT from 4 January to 21 May 2027, working on a real product with the team in Stockholm.",
     gives:
       "Next step: learning from experienced developers and contributing to real features from day one.",
   },
