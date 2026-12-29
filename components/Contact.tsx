@@ -18,7 +18,7 @@ export default function Contact() {
           </p>
         </div>
         <div className="flex flex-wrap gap-3">
-          <Button href={`mailto:${site.email}?subject=LIA%20internship`} variant="light">
+          <Button href={`mailto:${site.email}?subject=Hello%20Imran`} variant="light">
             Email me
           </Button>
           <Button href={site.linkedin} variant="outline-dark" external>
